@@ -28,6 +28,14 @@ Built as a hands-on project to practice: Matplotlib chart types (bar, pie, scatt
 
 ---
 
+## 📓 Kaggle Notebook
+ 
+The full analysis is also available as a single, runnable notebook on Kaggle, with the data already attached:
+ 
+[![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/hexsyro/neighborhood-pulse)
+ 
+It combines notebooks `01 to 05` in order. The reusable code lives in this repository's `src/` folder.
+
 ## 📁 Repository Structure
 
 ```
@@ -117,7 +125,7 @@ Then download the Yelp Open Dataset from Yelp's dataset page and place
 
 ## 📄 Data Sources
 
-- Business data: the **Yelp Open Dataset** (free, official, downloadable JSON, no scraping needed)
+- Business data: [Yelp Open Dataset](https://www.kaggle.com/datasets/yelp-dataset/yelp-dataset) (free, official, downloadable JSON, no scraping needed)
   - `yelp_academic_dataset_business.json` — one row per business: name, city, categories, stars, review count, open/closed, and more
   - Filtered by city name against a list of 47 Florida cities; only 11 appear in the data and Tampa holds most of the rows, so small-city results are anecdotal. A few names (e.g. Titusville, Hollywood) also exist in other states.
   - Primary category = the first match from a fixed list of 12 categories, otherwise "other", so the order of that list affects the rankings.
